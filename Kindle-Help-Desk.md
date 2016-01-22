@@ -4,7 +4,7 @@ Troubleshoot the kindle just read the below kindle settings, Go to Settings > De
 
 ## How can i turn on a kindle fire?
 
-To unlock the Kindle Fire, do a reset by holding down the power button for 20 seconds or more. Then turn on the device back on by click the power button again. If this doesn't work the first time, try holding the button down for 30 seconds or more.
+If you are facing [kindle connection problems](http://techassist.ezaplabs.com/kindle-help-desk/) then To unlock the Kindle Fire, do a reset by holding down the power button for 20 seconds or more. Then turn on the device back on by click the power button again. If this doesn't work the first time, try holding the button down for 30 seconds or more.
 
 ## What do I do if kindle freezes?
 
